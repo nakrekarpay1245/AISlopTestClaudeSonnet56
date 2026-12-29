@@ -1,0 +1,148 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cinzel", "Trajan Pro", Georgia, "Times New Roman", serif;
+  --font-sans: "Manrope", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    margin: 0;
+    overflow: hidden;
+    background-color: #03051a;
+    color: #eef1ff;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    overscroll-behavior: none;
+  }
+
+  button {
+    font-family: inherit;
+  }
+}
+
+/* ── small, hand-written motion system ─────────────────────────────────── */
+
+@keyframes yl-rise {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes yl-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes yl-breathe {
+  0%,
+  100% {
+    opacity: 0.62;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes yl-prompt {
+  0%,
+  100% {
+    box-shadow:
+      0 0 0 1px rgba(255, 210, 122, 0.14),
+      0 0 34px -8px rgba(255, 210, 122, 0.32),
+      inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  }
+  50% {
+    box-shadow:
+      0 0 0 1px rgba(255, 210, 122, 0.46),
+      0 0 64px -6px rgba(255, 210, 122, 0.5),
+      inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  }
+}
+
+@keyframes yl-twinkle {
+  0%,
+  100% {
+    opacity: 0.35;
+    transform: scale(0.85);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.1);
+  }
+}
+
+@keyframes yl-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+.yl-rise {
+  animation: yl-rise 0.8s cubic-bezier(0.16, 0.84, 0.3, 1) both;
+}
+
+.yl-fade {
+  animation: yl-fade 0.5s ease both;
+}
+
+.yl-breathe {
+  animation: yl-breathe 2.6s ease-in-out infinite;
+}
+
+.yl-prompt {
+  animation: yl-prompt 2.9s ease-in-out infinite;
+}
+
+.yl-twinkle {
+  animation: yl-twinkle 3.4s ease-in-out infinite;
+}
+
+.yl-float {
+  animation: yl-float 5.5s ease-in-out infinite;
+}
+
+.yl-title-shadow {
+  filter:
+    drop-shadow(0 0 46px rgba(255, 198, 112, 0.3))
+    drop-shadow(0 8px 18px rgba(0, 0, 0, 0.65));
+}
+
+.yl-gold-text {
+  background-image: linear-gradient(180deg, #fffaf0 0%, #ffe7b8 34%, #f3b768 68%, #bd8437 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .yl-rise,
+  .yl-fade,
+  .yl-breathe,
+  .yl-prompt,
+  .yl-twinkle,
+  .yl-float {
+    animation-duration: 0.01ms;
+    animation-iteration-count: 1;
+  }
+}
