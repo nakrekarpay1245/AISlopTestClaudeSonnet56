@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <g transform="translate(256, 256) scale(1.22) translate(-256, -256)">
+    <!-- Primary lime 4-point star sparkle -->
+    <path d="M 232 146 C 236 202, 250 216, 306 220 C 250 224, 236 238, 232 294 C 228 238, 214 224, 158 220 C 214 216, 228 202, 232 146 Z" fill="#C8FF3D" stroke="#101114" stroke-width="9" stroke-linejoin="round" />
+    <circle cx="232" cy="220" r="7" fill="#FFFFFF" />
+
+    <!-- Secondary white 4-point star sparkle (top-right) -->
+    <path d="M 346 138 C 349 166, 356 173, 384 176 C 356 179, 349 186, 346 214 C 343 186, 336 179, 308 176 C 336 173, 343 166, 346 138 Z" fill="#FFFFFF" stroke="#101114" stroke-width="7.5" stroke-linejoin="round" />
+
+    <!-- Small lime star sparkle (bottom-right) -->
+    <path d="M 326 286 C 328 310, 334 316, 358 318 C 334 320, 328 326, 326 350 C 324 326, 318 320, 294 318 C 318 316, 324 310, 326 286 Z" fill="#C8FF3D" stroke="#101114" stroke-width="7.5" stroke-linejoin="round" />
+
+    <!-- Small white accent dot (bottom-left) -->
+    <circle cx="174" cy="316" r="14" fill="#FFFFFF" stroke="#101114" stroke-width="7.5" />
+  </g>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <!-- Ground shadow -->
+  <ellipse cx="256" cy="390" rx="148" ry="16" fill="#8C8E90" opacity="0.26" />
+
+  <!-- Dark generic game controller body -->
+  <path d="M 154 174 H 358 C 398 174, 428 206, 432 252 L 438 326 C 440 358, 412 378, 382 366 L 342 336 H 170 L 130 366 C 100 378, 72 358, 74 326 L 80 252 C 84 206, 114 174, 154 174 Z" fill="#52555C" stroke="#101114" stroke-width="12" stroke-linejoin="round" />
+  <path d="M 162 194 H 350" stroke="#8C8E90" stroke-width="7" stroke-linecap="round" />
+
+  <!-- Simple Lime D-pad (left) -->
+  <path d="M 164 228 V 284 M 136 256 H 192" stroke="#101114" stroke-width="24" stroke-linecap="round" />
+  <path d="M 164 232 V 280 M 140 256 H 188" stroke="#C8FF3D" stroke-width="12" stroke-linecap="round" />
+
+  <!-- Center menu pills -->
+  <rect x="230" y="250" width="18" height="10" rx="5" fill="#101114" />
+  <rect x="264" y="250" width="18" height="10" rx="5" fill="#101114" />
+
+  <!-- Lime action buttons (right) -->
+  <circle cx="352" cy="238" r="18" fill="#C8FF3D" stroke="#101114" stroke-width="8" />
+  <circle cx="324" cy="274" r="18" fill="#7DD321" stroke="#101114" stroke-width="8" />
+</svg>

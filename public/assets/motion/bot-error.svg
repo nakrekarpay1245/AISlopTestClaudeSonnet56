@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <!-- Robot / Bot (top-left) -->
+  <!-- Antenna -->
+  <path d="M 164 114 V 84" stroke="#101114" stroke-width="10" stroke-linecap="round" />
+  <circle cx="164" cy="74" r="14" fill="#C8FF3D" stroke="#101114" stroke-width="8" />
+  <!-- Side ears -->
+  <rect x="66" y="160" width="20" height="44" rx="8" fill="#DADBD3" stroke="#101114" stroke-width="8" />
+  <rect x="242" y="160" width="20" height="44" rx="8" fill="#DADBD3" stroke="#101114" stroke-width="8" />
+  <!-- Bot Head -->
+  <rect x="86" y="116" width="156" height="128" rx="28" fill="#FFFFFF" stroke="#101114" stroke-width="10" />
+  <!-- Visor -->
+  <rect x="108" y="142" width="112" height="54" rx="16" fill="#101114" />
+  <!-- Bot Eyes (error X-eye + alert eye) -->
+  <path d="M 128 158 L 148 178 M 148 158 L 128 178" stroke="#C8FF3D" stroke-width="8" stroke-linecap="round" />
+  <path d="M 180 158 L 200 178 M 200 158 L 180 178" stroke="#C8FF3D" stroke-width="8" stroke-linecap="round" />
+  <!-- Bot Mouth bar -->
+  <path d="M 134 218 H 194" stroke="#52555C" stroke-width="8" stroke-linecap="round" />
+  <!-- Bot Torso shoulders -->
+  <path d="M 110 244 H 218 C 232 244, 242 254, 242 268 V 288 H 86 V 268 C 86 254, 96 244, 110 244 Z" fill="#DADBD3" stroke="#101114" stroke-width="10" stroke-linejoin="round" />
+
+  <!-- Warning Triangle with Exclamation Mark (top-right) -->
+  <path d="M 356 96 L 444 252 C 450 262, 442 276, 430 276 H 282 C 270 276, 262 262, 268 252 Z" fill="#C8FF3D" stroke="#101114" stroke-width="10" stroke-linejoin="round" />
+  <path d="M 294 260 H 418" stroke="#7DD321" stroke-width="8" stroke-linecap="round" />
+  <path d="M 356 154 V 208" stroke="#101114" stroke-width="14" stroke-linecap="round" />
+  <circle cx="356" cy="238" r="8.5" fill="#101114" />
+
+  <!-- Generic Mini Game Screen (bottom-center) -->
+  <rect x="118" y="314" width="276" height="132" rx="22" fill="#FFFFFF" stroke="#101114" stroke-width="10" />
+  <rect x="138" y="334" width="236" height="92" rx="12" fill="#52555C" stroke="#101114" stroke-width="6" />
+  <!-- Abstract broken game trace & small error cross -->
+  <path d="M 164 396 H 208 V 364 H 242" stroke="#C8FF3D" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="244" cy="364" r="7" fill="#C8FF3D" />
+  <path d="M 304 364 L 336 396 M 336 364 L 304 396" stroke="#C8FF3D" stroke-width="10" stroke-linecap="round" />
+</svg>

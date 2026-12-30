@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <ellipse cx="256" cy="414" rx="154" ry="14" fill="#8C8E90" opacity="0.24" />
+
+  <!-- Rounded terminal frame -->
+  <rect x="74" y="106" width="364" height="288" rx="34" fill="#FFFFFF" stroke="#101114" stroke-width="12" />
+  <!-- Title bar -->
+  <path d="M 74 140 C 74 121, 89 106, 108 106 H 404 C 423 106, 438 121, 438 140 V 170 H 74 Z" fill="#DADBD3" stroke="#101114" stroke-width="12" stroke-linejoin="round" />
+  <circle cx="116" cy="138" r="9" fill="#101114" />
+  <circle cx="148" cy="138" r="9" fill="#52555C" />
+  <circle cx="180" cy="138" r="9" fill="#8C8E90" />
+
+  <!-- Dark terminal screen -->
+  <rect x="100" y="192" width="312" height="176" rx="18" fill="#101114" />
+  <!-- Prompt chevron > and two simple abstract line bars (zero real code/text) -->
+  <path d="M 134 242 L 166 266 L 134 290" stroke="#C8FF3D" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="190" y="258" width="96" height="16" rx="8" fill="#C8FF3D" />
+  <rect x="134" y="314" width="198" height="14" rx="7" fill="#52555C" />
+</svg>

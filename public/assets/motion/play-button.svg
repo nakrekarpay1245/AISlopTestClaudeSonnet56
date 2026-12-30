@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <ellipse cx="256" cy="436" rx="130" ry="14" fill="#8C8E90" opacity="0.24" />
+
+  <!-- Rounded square button container -->
+  <rect x="92" y="92" width="328" height="328" rx="72" fill="#FFFFFF" stroke="#101114" stroke-width="12" />
+
+  <!-- Lime Play Triangle -->
+  <path d="M 196 168 L 352 256 L 196 344 Z" fill="#C8FF3D" stroke="#101114" stroke-width="12" stroke-linejoin="round" />
+
+  <!-- Single crisp white highlight -->
+  <path d="M 218 196 L 288 236" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" />
+</svg>

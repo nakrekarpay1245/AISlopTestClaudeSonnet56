@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <!-- Subtle ground shadow -->
+  <ellipse cx="256" cy="434" rx="108" ry="14" fill="#8C8E90" opacity="0.24" />
+
+  <!-- Subtle lime offset accent behind skull -->
+  <path d="M 266 78 C 176 78, 122 144, 122 226 C 122 278, 144 314, 176 334 V 382 C 176 402, 192 416, 212 416 H 320 C 340 416, 356 402, 356 382 V 334 C 388 314, 410 278, 410 226 C 410 144, 356 78, 266 78 Z" fill="#C8FF3D" />
+
+  <!-- Main Skull silhouette (cranium + jaw) -->
+  <path d="M 256 76 C 166 76, 112 142, 112 224 C 112 276, 134 312, 166 332 V 380 C 166 400, 182 414, 202 414 H 310 C 330 414, 346 400, 346 380 V 332 C 378 312, 400 276, 400 224 C 400 142, 346 76, 256 76 Z" fill="#FFFFFF" stroke="#101114" stroke-width="10" stroke-linejoin="round" />
+
+  <!-- Jaw subtle shading -->
+  <path d="M 176 350 H 336 V 380 C 336 394, 326 404, 310 404 H 202 C 186 404, 176 394, 176 380 Z" fill="#DADBD3" opacity="0.55" />
+
+  <!-- Cheekbone contours -->
+  <path d="M 136 276 C 154 288, 172 296, 186 312" stroke="#101114" stroke-width="8" stroke-linecap="round" />
+  <path d="M 376 276 C 358 288, 340 296, 326 312" stroke="#101114" stroke-width="8" stroke-linecap="round" />
+
+  <!-- Two clean hollow non-cute geometric eye sockets -->
+  <path d="M 154 202 C 154 180, 182 172, 214 184 C 230 190, 236 216, 224 234 C 212 250, 178 250, 162 236 C 154 228, 154 214, 154 202 Z" fill="#101114" />
+  <path d="M 358 202 C 358 180, 330 172, 298 184 C 282 190, 276 216, 288 234 C 300 250, 334 250, 350 236 C 358 228, 358 214, 358 202 Z" fill="#101114" />
+
+  <!-- Nasal cavity (inverted rounded triangle) -->
+  <path d="M 256 254 L 236 292 C 234 298, 240 304, 248 302 L 256 298 L 264 302 C 272 304, 278 298, 276 292 Z" fill="#101114" />
+
+  <!-- Simple tooth dividers -->
+  <path d="M 212 362 V 412 M 256 362 V 412 M 300 362 V 412" stroke="#101114" stroke-width="9" stroke-linecap="round" />
+  <path d="M 186 356 H 326" stroke="#101114" stroke-width="8" stroke-linecap="round" />
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <!-- Soft shadow beneath cross pad -->
+  <ellipse cx="256" cy="450" rx="140" ry="16" fill="#8C8E90" opacity="0.24" />
+
+  <!-- Subtle cross hub connecting the 4 directional keys -->
+  <rect x="218" y="218" width="76" height="76" rx="18" fill="#DADBD3" stroke="#101114" stroke-width="8" />
+  <circle cx="256" cy="256" r="14" fill="#8C8E90" />
+
+  <!-- UP key -->
+  <rect x="204" y="68" width="104" height="104" rx="22" fill="#FFFFFF" stroke="#101114" stroke-width="10" />
+  <path d="M 222 158 H 290" stroke="#DADBD3" stroke-width="8" stroke-linecap="round" />
+  <path d="M 256 96 L 230 128 H 246 V 146 H 266 V 128 H 282 Z" fill="#101114" stroke="#101114" stroke-width="4" stroke-linejoin="round" />
+
+  <!-- DOWN key -->
+  <rect x="204" y="340" width="104" height="104" rx="22" fill="#FFFFFF" stroke="#101114" stroke-width="10" />
+  <path d="M 222 430 H 290" stroke="#DADBD3" stroke-width="8" stroke-linecap="round" />
+  <path d="M 256 416 L 230 384 H 246 V 366 H 266 V 384 H 282 Z" fill="#101114" stroke="#101114" stroke-width="4" stroke-linejoin="round" />
+
+  <!-- LEFT key -->
+  <rect x="68" y="204" width="104" height="104" rx="22" fill="#FFFFFF" stroke="#101114" stroke-width="10" />
+  <path d="M 86 294 H 154" stroke="#DADBD3" stroke-width="8" stroke-linecap="round" />
+  <path d="M 96 256 L 128 230 V 246 H 146 V 266 H 128 V 282 Z" fill="#101114" stroke="#101114" stroke-width="4" stroke-linejoin="round" />
+
+  <!-- RIGHT key (lime active highlight) -->
+  <rect x="340" y="204" width="104" height="104" rx="22" fill="#C8FF3D" stroke="#101114" stroke-width="10" />
+  <path d="M 358 294 H 426" stroke="#7DD321" stroke-width="9" stroke-linecap="round" />
+  <path d="M 360 220 H 420" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" />
+  <path d="M 416 256 L 384 230 V 246 H 366 V 266 H 384 V 282 Z" fill="#101114" stroke="#101114" stroke-width="4" stroke-linejoin="round" />
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <ellipse cx="232" cy="436" rx="92" ry="13" fill="#8C8E90" opacity="0.24" />
+
+  <!-- Mic capsule -->
+  <rect x="172" y="84" width="120" height="196" rx="60" fill="#FFFFFF" stroke="#101114" stroke-width="12" />
+  <!-- Lime grille bars -->
+  <rect x="198" y="128" width="68" height="16" rx="8" fill="#C8FF3D" stroke="#101114" stroke-width="6" />
+  <rect x="198" y="162" width="68" height="16" rx="8" fill="#C8FF3D" stroke="#101114" stroke-width="6" />
+  <rect x="198" y="196" width="68" height="16" rx="8" fill="#7DD321" stroke="#101114" stroke-width="6" />
+
+  <!-- U-mount cradle & stand -->
+  <path d="M 136 226 V 248 C 136 304, 178 346, 232 346 C 286 346, 328 304, 328 248 V 226" stroke="#101114" stroke-width="12" stroke-linecap="round" />
+  <path d="M 232 346 V 416" stroke="#101114" stroke-width="12" stroke-linecap="round" />
+  <path d="M 164 416 H 300" stroke="#101114" stroke-width="14" stroke-linecap="round" />
+
+  <!-- Two small sound waves on right -->
+  <path d="M 360 154 C 380 176, 380 206, 360 228" stroke="#7DD321" stroke-width="11" stroke-linecap="round" />
+  <path d="M 392 132 C 422 168, 422 214, 392 250" stroke="#101114" stroke-width="11" stroke-linecap="round" />
+</svg>

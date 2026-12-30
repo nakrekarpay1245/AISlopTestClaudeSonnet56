@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <defs>
+    <clipPath id="globeSingleClip">
+      <circle cx="256" cy="256" r="150" />
+    </clipPath>
+  </defs>
+
+  <ellipse cx="256" cy="436" rx="116" ry="14" fill="#8C8E90" opacity="0.24" />
+  <circle cx="256" cy="256" r="156" fill="#FFFFFF" />
+
+  <g clip-path="url(#globeSingleClip)">
+    <!-- Stylized lime continents -->
+    <path d="M 134 196 C 172 168, 214 190, 200 230 C 190 258, 152 266, 134 292 C 110 268, 114 218, 134 196 Z" fill="#C8FF3D" stroke="#101114" stroke-width="9" stroke-linejoin="round" />
+    <path d="M 294 170 C 340 166, 390 212, 372 270 C 358 310, 308 320, 286 288 C 272 260, 262 188, 294 170 Z" fill="#C8FF3D" stroke="#101114" stroke-width="9" stroke-linejoin="round" />
+    <path d="M 202 316 C 230 306, 276 320, 266 362 C 252 386, 196 382, 188 348 C 184 330, 192 320, 202 316 Z" fill="#7DD321" stroke="#101114" stroke-width="9" stroke-linejoin="round" />
+
+    <!-- Meridian & parallels -->
+    <ellipse cx="256" cy="256" rx="76" ry="156" stroke="#101114" stroke-width="9" />
+    <path d="M 96 256 H 416" stroke="#101114" stroke-width="9" />
+    <path d="M 118 184 C 198 206, 314 206, 394 184" stroke="#101114" stroke-width="8" />
+    <path d="M 118 328 C 198 306, 314 306, 394 328" stroke="#101114" stroke-width="8" />
+  </g>
+
+  <circle cx="256" cy="256" r="156" stroke="#101114" stroke-width="12" />
+</svg>

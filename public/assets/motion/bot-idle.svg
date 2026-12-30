@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <ellipse cx="256" cy="434" rx="126" ry="14" fill="#8C8E90" opacity="0.24" />
+
+  <!-- Antenna (same character language as bot-error.svg) -->
+  <path d="M 256 134 V 90" stroke="#101114" stroke-width="12" stroke-linecap="round" />
+  <circle cx="256" cy="76" r="18" fill="#C8FF3D" stroke="#101114" stroke-width="10" />
+
+  <!-- Side ears -->
+  <rect x="92" y="198" width="28" height="62" rx="12" fill="#DADBD3" stroke="#101114" stroke-width="10" />
+  <rect x="392" y="198" width="28" height="62" rx="12" fill="#DADBD3" stroke="#101114" stroke-width="10" />
+
+  <!-- Bot Head -->
+  <rect x="120" y="136" width="272" height="196" rx="40" fill="#FFFFFF" stroke="#101114" stroke-width="12" />
+
+  <!-- Dark Visor -->
+  <rect x="154" y="172" width="204" height="84" rx="22" fill="#101114" />
+  <!-- Friendly Lime Eyes -->
+  <circle cx="210" cy="214" r="18" fill="#C8FF3D" />
+  <circle cx="205" cy="208" r="5" fill="#FFFFFF" />
+  <circle cx="302" cy="214" r="18" fill="#C8FF3D" />
+  <circle cx="297" cy="208" r="5" fill="#FFFFFF" />
+
+  <!-- Friendly Smile -->
+  <path d="M 218 286 Q 256 308 294 286" stroke="#101114" stroke-width="10" stroke-linecap="round" />
+
+  <!-- Bot Torso / Shoulders -->
+  <path d="M 156 332 H 356 C 378 332, 392 348, 392 370 V 408 H 120 V 370 C 120 348, 134 332, 156 332 Z" fill="#DADBD3" stroke="#101114" stroke-width="12" stroke-linejoin="round" />
+  <rect x="218" y="362" width="76" height="18" rx="9" fill="#C8FF3D" stroke="#101114" stroke-width="7" />
+</svg>

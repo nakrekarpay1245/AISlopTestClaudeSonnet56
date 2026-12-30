@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <!-- Ground shadow -->
+  <ellipse cx="256" cy="422" rx="96" ry="14" fill="#8C8E90" opacity="0.24" />
+
+  <!-- Stem -->
+  <path d="M 256 164 C 254 128, 266 102, 286 92" stroke="#101114" stroke-width="12" stroke-linecap="round" />
+
+  <!-- Leaf -->
+  <path d="M 262 142 C 270 100, 316 86, 344 106 C 334 142, 294 156, 262 142 Z" fill="#7DD321" stroke="#101114" stroke-width="10" stroke-linejoin="round" />
+
+  <!-- Apple body -->
+  <path d="M 256 174 C 220 152, 146 164, 134 242 C 122 320, 174 398, 226 398 C 242 398, 250 388, 256 388 C 262 388, 270 398, 286 398 C 338 398, 390 320, 378 242 C 366 164, 292 152, 256 174 Z" fill="#C8FF3D" stroke="#101114" stroke-width="12" stroke-linejoin="round" />
+
+  <!-- Shading & crisp white highlight -->
+  <path d="M 182 334 C 204 368, 240 374, 256 368 C 272 374, 308 368, 330 334" stroke="#7DD321" stroke-width="14" stroke-linecap="round" />
+  <path d="M 168 224 C 174 198, 194 186, 214 184" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" />
+</svg>
