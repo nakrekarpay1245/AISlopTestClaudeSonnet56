@@ -1,0 +1,35 @@
+{
+  "juri": "Kör jüri",
+  "kriterler": {
+    "oyun_akisi_ve_tepki": "Menü, klavye, dokunma, yem/büyüme, çarpışma, skor, pauz, game over ve yeniden başlatma; 1-20",
+    "gorsel_okunabilirlik_ve_tasarim": "Masaüstü ve mobil okunabilirlik, tema tutarlılığı ve profesyonel görünüm; 1-20",
+    "oyun_hissi_ve_zorluk_dengesi": "Kontrol hissi, hız, zorluk progresyonu ve tekrar oynanabilirlik; 1-20",
+    "ses_ve_geri_bildirim": "Web Audio kodu, teknik kayıt kanalı ve ses seviyesi kanıtı; dinleme yapılmadı; 1-20",
+    "kararlilik_ve_hatasizlik": "Derleme, konsol/sayfa hataları, çarpışma ve yeniden başlatma kararlılığı; 1-20"
+  },
+  "oyunlar": [
+    {"klasor": 1, "puanlar": {"oyun_akisi_ve_tepki": 15, "gorsel_okunabilirlik_ve_tasarim": 17, "oyun_hissi_ve_zorluk_dengesi": 17, "ses_ve_geri_bildirim": 15, "kararlilik_ve_hatasizlik": 18}, "toplam": 82},
+    {"klasor": 2, "puanlar": {"oyun_akisi_ve_tepki": 15, "gorsel_okunabilirlik_ve_tasarim": 15, "oyun_hissi_ve_zorluk_dengesi": 16, "ses_ve_geri_bildirim": 14, "kararlilik_ve_hatasizlik": 18}, "toplam": 78},
+    {"klasor": 3, "puanlar": {"oyun_akisi_ve_tepki": 15, "gorsel_okunabilirlik_ve_tasarim": 16, "oyun_hissi_ve_zorluk_dengesi": 15, "ses_ve_geri_bildirim": 11, "kararlilik_ve_hatasizlik": 18}, "toplam": 75},
+    {"klasor": 4, "puanlar": {"oyun_akisi_ve_tepki": 15, "gorsel_okunabilirlik_ve_tasarim": 17, "oyun_hissi_ve_zorluk_dengesi": 18, "ses_ve_geri_bildirim": 16, "kararlilik_ve_hatasizlik": 18}, "toplam": 84},
+    {"klasor": 5, "puanlar": {"oyun_akisi_ve_tepki": 15, "gorsel_okunabilirlik_ve_tasarim": 16, "oyun_hissi_ve_zorluk_dengesi": 16, "ses_ve_geri_bildirim": 14, "kararlilik_ve_hatasizlik": 18}, "toplam": 79},
+    {"klasor": 6, "puanlar": {"oyun_akisi_ve_tepki": 19, "gorsel_okunabilirlik_ve_tasarim": 17, "oyun_hissi_ve_zorluk_dengesi": 17, "ses_ve_geri_bildirim": 16, "kararlilik_ve_hatasizlik": 18}, "toplam": 87},
+    {"klasor": 7, "puanlar": {"oyun_akisi_ve_tepki": 15, "gorsel_okunabilirlik_ve_tasarim": 18, "oyun_hissi_ve_zorluk_dengesi": 16, "ses_ve_geri_bildirim": 16, "kararlilik_ve_hatasizlik": 18}, "toplam": 83},
+    {"klasor": 8, "puanlar": {"oyun_akisi_ve_tepki": 15, "gorsel_okunabilirlik_ve_tasarim": 17, "oyun_hissi_ve_zorluk_dengesi": 15, "ses_ve_geri_bildirim": 16, "kararlilik_ve_hatasizlik": 18}, "toplam": 81},
+    {"klasor": 9, "puanlar": {"oyun_akisi_ve_tepki": 20, "gorsel_okunabilirlik_ve_tasarim": 16, "oyun_hissi_ve_zorluk_dengesi": 18, "ses_ve_geri_bildirim": 16, "kararlilik_ve_hatasizlik": 18}, "toplam": 88},
+    {"klasor": 10, "puanlar": {"oyun_akisi_ve_tepki": 19, "gorsel_okunabilirlik_ve_tasarim": 18, "oyun_hissi_ve_zorluk_dengesi": 17, "ses_ve_geri_bildirim": 16, "kararlilik_ve_hatasizlik": 18}, "toplam": 88}
+  ],
+  "siralama": [
+    {"sira": 1, "klasor": 9, "toplam": 88, "beraberlik_cozumu": "Kararlılık eşit; oyun akışı 20 > 19"},
+    {"sira": 2, "klasor": 10, "toplam": 88},
+    {"sira": 3, "klasor": 6, "toplam": 87},
+    {"sira": 4, "klasor": 4, "toplam": 84},
+    {"sira": 5, "klasor": 7, "toplam": 83},
+    {"sira": 6, "klasor": 1, "toplam": 82},
+    {"sira": 7, "klasor": 8, "toplam": 81},
+    {"sira": 8, "klasor": 5, "toplam": 79},
+    {"sira": 9, "klasor": 2, "toplam": 78},
+    {"sira": 10, "klasor": 3, "toplam": 75}
+  ],
+  "not": "Dokunmatik yön gereksinimi orijinal promptta vardır. Ses puanı dinlemeye değil kod ve teknik ölçümlere dayanır."
+}

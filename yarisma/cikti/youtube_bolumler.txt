@@ -1,0 +1,39 @@
+00:00 Giriş animasyonu
+00:04 Giriş ve yarışma
+00:38 Aynı prompt
+01:00 İsimler kapalı
+01:20 1. kayıt: Ay Sarmalı
+01:49 2. kayıt: Kintsugi
+02:12 3. kayıt: Sir
+02:37 4. kayıt: KuyrukYıldızı
+02:59 5. kayıt: Pelagic
+03:21 6. kayıt: Yıldız Yılanı
+03:42 7. kayıt: Sumi
+04:03 8. kayıt: Abis
+04:27 9. kayıt: YılanLoop
+04:48 10. kayıt: Yankı
+05:05 Kilitli puanlara geçiş
+05:19 Kilitli puan: Abis
+05:45 Kilitli puan: Yankı
+06:11 Kilitli puan: KuyrukYıldızı
+06:35 Kilitli puan: YılanLoop
+06:56 Kilitli puan: Yıldız Yılanı
+07:15 Kilitli puan: Kintsugi
+07:37 Kilitli puan: Ay Sarmalı
+07:58 Kilitli puan: Sumi
+08:18 Kilitli puan: Sir
+08:45 Kilitli puan: Pelagic
+09:20 Kilitli jüri birincisi
+09:25 İsimleri açma
+09:37 Model: Kimi K3.1 Pro
+09:43 Model: MiMo-V2.6-Pro
+09:51 Model: Hy4 Flash
+09:59 Model: MiniMax M3
+10:05 Model: DeepSeek-V4.1-Flash (Max)
+10:13 Model: Gemini 4 Hydrogen
+10:19 Model: DeepSeek-V4.1-Flash (High)
+10:27 Model: Amazon Ergo 1.0
+10:33 Model: Claude Sonnet 5.6
+10:41 Model: GPT-6 Luna
+10:49 DeepSeek varyantları
+11:02 Kapanış

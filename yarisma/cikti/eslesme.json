@@ -1,0 +1,16 @@
+{
+  "kaynaklar": ["AIModelList.md", "kayit/numara.json", "kayit/ayar.mjs", "model-logolari/zip-01..10.png"],
+  "not": "PROJE_HARITASI.md'deki oyun sıralaması güncel klasör içeriğiyle örtüşmediği için kullanılmadı. Eşleşme numara.json ve ayar.mjs ile doğrulandı.",
+  "eslesmeler": [
+    {"klasor": 1, "zip": "01", "model": "Gemini 4 Hydrogen", "oyun": "Kintsugi", "kayit": "02-kintsugi.mp4", "logo": "zip-01.png"},
+    {"klasor": 2, "zip": "02", "model": "Claude Sonnet 5.6", "oyun": "Sir", "kayit": "03-sir.mp4", "logo": "zip-02.png"},
+    {"klasor": 3, "zip": "03", "model": "GPT-6 Luna", "oyun": "Pelagic", "kayit": "05-pelagic.mp4", "logo": "zip-03.png"},
+    {"klasor": 4, "zip": "04", "model": "MiniMax M3", "oyun": "YılanLoop", "kayit": "09-yilan-loop.mp4", "logo": "zip-04.png"},
+    {"klasor": 5, "zip": "05", "model": "Amazon Ergo 1.0", "oyun": "Sumi", "kayit": "07-sumi.mp4", "logo": "zip-05.png"},
+    {"klasor": 6, "zip": "06", "model": "Hy4 Flash", "alias": "Hy4.1 Flash", "oyun": "KuyrukYıldızı", "kayit": "04-kuyrukyildizi.mp4", "logo": "zip-06.png"},
+    {"klasor": 7, "zip": "07", "model": "DeepSeek-V4.1-Flash (Max)", "oyun": "Yıldız Yılanı", "kayit": "06-yildiz-yilani.mp4", "logo": "zip-07.png"},
+    {"klasor": 8, "zip": "08", "model": "DeepSeek-V4.1-Flash (High)", "oyun": "Ay Sarmalı", "kayit": "01-ay-sarmali.mp4", "logo": "zip-08.png"},
+    {"klasor": 9, "zip": "09", "model": "Kimi K3.1 Pro", "oyun": "Abis", "kayit": "08-abis.mp4", "logo": "zip-09.png"},
+    {"klasor": 10, "zip": "10", "model": "MiMo-V2.6-Pro", "oyun": "Yankı", "kayit": "10-yanki.mp4", "logo": "zip-10.png"}
+  ]
+}
