@@ -1,0 +1,47 @@
+{
+  "name": "erkanyaprak-premium-sample",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "render:sample": "remotion render src/index.tsx PremiumSample ../premium-ornek-30sn.mp4 --codec=h264 --crf=18 --pixel-format=yuv420p --concurrency=1",
+    "still:sample": "remotion still src/index.tsx PremiumSample ../premium-ornek-kare.png --frame=120"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.2.8",
+    "@motion-canvas/2d": "3.17.2",
+    "@motion-canvas/core": "3.17.2",
+    "@motion-canvas/ffmpeg": "3.17.2",
+    "@motion-canvas/vite-plugin": "3.17.2",
+    "@react-three/fiber": "8.18.0",
+    "@react-three/postprocessing": "^2.16.3",
+    "@remotion/bundler": "4.0.552",
+    "@remotion/cli": "4.0.552",
+    "@remotion/effects": "4.0.552",
+    "@remotion/google-fonts": "4.0.552",
+    "@remotion/layout-utils": "4.0.552",
+    "@remotion/media-utils": "4.0.552",
+    "@remotion/motion-blur": "4.0.552",
+    "@remotion/noise": "4.0.552",
+    "@remotion/paths": "4.0.552",
+    "@remotion/renderer": "4.0.552",
+    "@remotion/shapes": "4.0.552",
+    "@remotion/three": "4.0.552",
+    "@remotion/transitions": "4.0.552",
+    "n8ao": "^1.6.6",
+    "postprocessing": "^6.36.6",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.552",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@motion-canvas/create": "^3.17.2",
+    "@sparticuz/chromium": "^158.0.1",
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "@types/three": "^0.170.0",
+    "puppeteer-core": "^26.3.0",
+    "typescript": "5.9.3"
+  }
+}

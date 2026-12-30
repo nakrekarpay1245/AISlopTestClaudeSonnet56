@@ -1,0 +1,12 @@
+[
+  {
+    "id": "github-portfolio",
+    "url": "http://nakrekarpay1245.github.io/",
+    "error": "Error: net::ERR_EMPTY_RESPONSE at http://nakrekarpay1245.github.io/"
+  },
+  {
+    "id": "agency",
+    "url": "https://erkanyaprakagency.netlify.app/",
+    "error": "Error: net::ERR_CONNECTION_CLOSED at https://erkanyaprakagency.netlify.app/"
+  }
+]

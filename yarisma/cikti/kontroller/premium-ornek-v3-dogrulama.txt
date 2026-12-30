@@ -1,0 +1,25 @@
+Premium 30 saniye örnek — final doğrulama
+Tarih: 2026-12-30
+Dosya: yarisma/cikti/premium-ornek-30sn.mp4
+SHA-256: 3b7f22cce6f99224a8c2b260e58502673651829fce60f901de6787cf59bfe338
+
+Yapılandırma
+- 1280×720, 30 fps, H.264 High, 900 kare, video 30.000 sn.
+- AAC-LC, 48 kHz stereo, 30.016 sn (AAC frame padding).
+- Dosya boyutu: 8.935.983 byte.
+
+Kontroller
+- ffprobe -count_frames: 900/900 kare.
+- Tam ffmpeg decode: hata yok.
+- blackdetect: siyah bölüm bulunamadı.
+- 900 karenin tamamında YAVG > 200 bulunamadı; beyaz kare kalmadı.
+- freezedetect: 6.533–7.633 sn kısa sinyal; kaynak hook clip'in son tutmasından kaynaklanıyor.
+- Ses AAC bitstream'i önceki v2 ile birebir aynıdır.
+- Entegre ses seviyesi: -13.9 LUFS; true peak: -3.0 dBFS.
+- Değişmeyen video bölümlerinde v2'ye göre SSIM: prefix 0.994602, suffix 0.995632.
+
+Kaynak düzeltmesi
+- Önceki v2'de frame 90'da WebGL lightLeak canvas'tan kaynaklanan beyaz kare vardı.
+- LightLeakOverlay artık WebGL yerine Canvas 2D kullanıyor.
+- Final, doğrulanmış v2'nin 0–89 ve 114–899 kareleri ile yeni Canvas 2D 90–113 segmentinin birleştirilmesiyle üretildi; ses kanalı değiştirilmedi.
+- Önceki v2 yedek: yarisma/cikti/kontroller/premium-ornek-v2-webgl.mp4

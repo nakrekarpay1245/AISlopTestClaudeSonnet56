@@ -1,0 +1,22 @@
+import { chromium } from "playwright";
+const b = await chromium.launch({ args: ["--no-sandbox","--disable-dev-shm-usage"] });
+const p = await b.newPage({ viewport: { width: 1920, height: 1080 } });
+const errs=[]; p.on("pageerror", e => errs.push(e.message));
+await p.goto("http://127.0.0.1:5173/", { waitUntil: "load" });
+await p.waitForTimeout(1400);
+await p.keyboard.press("Space");
+await p.waitForTimeout(700);
+await p.screenshot({ path: "shots/H-start.png" });
+console.log("t=0.7s", JSON.stringify(await p.evaluate(() => { const g=window.__ay,s=g.state; return {head:s.cells[0],food:s.food,phase:g.phase}; })));
+await p.waitForTimeout(2200);
+console.log("t=2.9s", JSON.stringify(await p.evaluate(() => { const g=window.__ay,s=g.state; return {head:s.cells[0],phase:g.phase,alive:s.alive}; })));
+await p.waitForTimeout(2600);
+console.log("t=5.5s", JSON.stringify(await p.evaluate(() => { const g=window.__ay,s=g.state; return {phase:g.phase,score:s.score}; })));
+// vertical start via arrow key from title
+await p.reload({ waitUntil: "load" }); await p.waitForTimeout(1300);
+await p.keyboard.press("ArrowUp");
+await p.waitForTimeout(600);
+console.log("start up:", JSON.stringify(await p.evaluate(() => { const g=window.__ay,s=g.state; return {head:s.cells[0],dir:s.dir,food:s.food,phase:g.phase}; })));
+await p.screenshot({ path: "shots/I-start-up.png" });
+console.log(errs.length? "ERR "+errs.join("|") : "no page errors");
+await b.close();

@@ -1,0 +1,177 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cinzel", Georgia, "Times New Roman", serif;
+  --font-poetic: "Cormorant Garamond", Georgia, serif;
+  --font-ui: "Jost", ui-sans-serif, system-ui, sans-serif;
+  --color-gold: #f6dca6;
+  --color-ember: #ffb347;
+  --color-ash: #b9b2c9;
+  --color-ink: #04060d;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  background: #04060d;
+  color: #f4e9d8;
+  font-family: var(--font-ui);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+canvas {
+  display: block;
+}
+
+/* The 16:9 stage acts as a container so every HUD size scales with the frame. */
+.stage {
+  container-type: size;
+  position: relative;
+  width: min(100vw, 177.7778vh);
+  height: min(100vh, 56.25vw);
+  overflow: hidden;
+  background: #04060d;
+  box-shadow: 0 0 18vmax rgba(0, 0, 0, 0.92);
+}
+
+.txt-shadow {
+  text-shadow: 0 0.1cqw 0.8cqw rgba(3, 4, 10, 0.9);
+}
+
+.stage-title {
+  background: linear-gradient(180deg, #fff8e6 0%, #ffdc9a 38%, #f0a45c 72%, #c26a4e 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 0 0.55cqw rgba(255, 190, 110, 0.35))
+    drop-shadow(0 0.2cqw 0.9cqw rgba(4, 6, 14, 0.85));
+}
+
+.panel {
+  background: radial-gradient(
+      ellipse at 50% 0%,
+      rgba(70, 50, 96, 0.5) 0%,
+      rgba(8, 10, 24, 0.72) 62%
+    ),
+    rgba(6, 8, 20, 0.66);
+  border: 1px solid rgba(246, 220, 166, 0.22);
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.03) inset,
+    0 1.2cqw 4cqw rgba(2, 3, 12, 0.65), 0 0 3cqw rgba(120, 90, 200, 0.18);
+  backdrop-filter: blur(6px);
+}
+
+.hairline {
+  background: linear-gradient(
+    90deg,
+    rgba(246, 220, 166, 0) 0%,
+    rgba(246, 220, 166, 0.65) 50%,
+    rgba(246, 220, 166, 0) 100%
+  );
+}
+
+.anim-rise {
+  animation: as-rise 0.55s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+.anim-fade {
+  animation: as-fade 0.5s ease both;
+}
+
+.anim-pulse {
+  animation: as-pulse 2.1s ease-in-out infinite;
+}
+
+.anim-breathe {
+  animation: as-breathe 4.5s ease-in-out infinite;
+}
+
+.anim-toast {
+  animation: as-toast 2.6s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+.anim-pop {
+  animation: as-pop 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes as-rise {
+  from {
+    opacity: 0;
+    transform: translateY(1.2cqw);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes as-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes as-pulse {
+  0%,
+  100% {
+    opacity: 0.38;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes as-breathe {
+  0%,
+  100% {
+    opacity: 0.55;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.04);
+  }
+}
+
+@keyframes as-toast {
+  0% {
+    opacity: 0;
+    transform: translateY(-1cqw) scale(0.97);
+  }
+  10% {
+    opacity: 1;
+    transform: none;
+  }
+  78% {
+    opacity: 1;
+    transform: none;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-0.6cqw);
+  }
+}
+
+@keyframes as-pop {
+  0% {
+    opacity: 0;
+    transform: scale(0.86);
+  }
+  60% {
+    opacity: 1;
+    transform: scale(1.02);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}

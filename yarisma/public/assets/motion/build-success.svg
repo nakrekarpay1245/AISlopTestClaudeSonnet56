@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <ellipse cx="240" cy="416" rx="146" ry="14" fill="#8C8E90" opacity="0.24" />
+
+  <!-- Compact terminal card -->
+  <rect x="68" y="106" width="326" height="268" rx="32" fill="#FFFFFF" stroke="#101114" stroke-width="12" />
+  <path d="M 68 138 C 68 120, 82 106, 100 106 H 362 C 380 106, 394 120, 394 138 V 164 H 68 Z" fill="#DADBD3" stroke="#101114" stroke-width="12" stroke-linejoin="round" />
+  <circle cx="106" cy="135" r="8" fill="#101114" />
+  <circle cx="134" cy="135" r="8" fill="#52555C" />
+  <circle cx="162" cy="135" r="8" fill="#8C8E90" />
+
+  <rect x="92" y="186" width="278" height="162" rx="16" fill="#101114" />
+  <path d="M 124 236 L 154 260 L 124 284" stroke="#C8FF3D" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="176" y="252" width="84" height="14" rx="7" fill="#C8FF3D" />
+
+  <!-- Success Check Badge overlapping bottom-right -->
+  <circle cx="378" cy="346" r="68" fill="#C8FF3D" stroke="#101114" stroke-width="12" />
+  <path d="M 346 348 L 368 370 L 414 322" stroke="#101114" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

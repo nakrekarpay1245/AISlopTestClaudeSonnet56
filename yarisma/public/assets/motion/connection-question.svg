@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <!-- Subtle shadow -->
+  <ellipse cx="116" cy="340" rx="38" ry="10" fill="#8C8E90" opacity="0.22" />
+  <ellipse cx="396" cy="340" rx="38" ry="10" fill="#8C8E90" opacity="0.22" />
+
+  <!-- Curved dashed line between the two small nodes -->
+  <path d="M 148 254 C 194 176, 318 176, 364 254" stroke="#101114" stroke-width="10" stroke-linecap="round" stroke-dasharray="12 16" />
+
+  <!-- Two small nodes -->
+  <circle cx="116" cy="276" r="40" fill="#FFFFFF" stroke="#101114" stroke-width="10" />
+  <circle cx="116" cy="276" r="16" fill="#C8FF3D" stroke="#101114" stroke-width="6" />
+
+  <circle cx="396" cy="276" r="40" fill="#FFFFFF" stroke="#101114" stroke-width="10" />
+  <circle cx="396" cy="276" r="16" fill="#C8FF3D" stroke="#101114" stroke-width="6" />
+
+  <!-- Large Question Mark Badge in center -->
+  <circle cx="256" cy="222" r="66" fill="#C8FF3D" stroke="#101114" stroke-width="11" />
+  <path d="M 234 202 C 234 180, 278 180, 278 204 C 278 220, 256 222, 256 238" stroke="#101114" stroke-width="12" stroke-linecap="round" />
+  <circle cx="256" cy="260" r="8" fill="#101114" />
+</svg>

@@ -1,0 +1,6 @@
+# Remotion/Vite dependencies and generated caches
+**/node_modules/
+**/.cache/
+**/.remotion/
+**/dist/
+**/*.log

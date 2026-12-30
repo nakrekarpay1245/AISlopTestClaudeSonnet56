@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <!-- Ground shadow (consistent with snake-idle, shifted for eating space) -->
+  <ellipse cx="216" cy="370" rx="154" ry="18" fill="#8C8E90" opacity="0.28" />
+
+  <g transform="translate(-40, 0)">
+    <!-- Tail tip -->
+    <path d="M 96 292 C 74 288, 66 266, 82 254 C 94 246, 112 260, 114 278" fill="#C8FF3D" stroke="#101114" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Segment 1 -->
+    <circle cx="114" cy="296" r="28" fill="#C8FF3D" stroke="#101114" stroke-width="10" />
+    <path d="M 96 310 A 22 22 0 0 0 132 310" stroke="#7DD321" stroke-width="8" stroke-linecap="round" />
+
+    <!-- Segment 2 -->
+    <circle cx="154" cy="308" r="35" fill="#C8FF3D" stroke="#101114" stroke-width="10" />
+    <path d="M 131 324 A 28 28 0 0 0 177 324" stroke="#7DD321" stroke-width="9" stroke-linecap="round" />
+    <path d="M 140 284 A 24 24 0 0 1 164 282" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" />
+
+    <!-- Segment 3 -->
+    <circle cx="204" cy="294" r="39" fill="#C8FF3D" stroke="#101114" stroke-width="10" />
+    <path d="M 178 313 A 32 32 0 0 0 230 313" stroke="#7DD321" stroke-width="10" stroke-linecap="round" />
+    <path d="M 188 267 A 28 28 0 0 1 214 264" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" />
+
+    <!-- Segment 4 -->
+    <circle cx="252" cy="258" r="41" fill="#C8FF3D" stroke="#101114" stroke-width="10" />
+    <path d="M 226 279 A 34 34 0 0 0 278 279" stroke="#7DD321" stroke-width="10" stroke-linecap="round" />
+    <path d="M 234 229 A 28 28 0 0 1 262 226" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" />
+
+    <!-- Segment 5 -->
+    <circle cx="300" cy="242" r="43" fill="#C8FF3D" stroke="#101114" stroke-width="10" />
+    <path d="M 272 264 A 36 36 0 0 0 328 264" stroke="#7DD321" stroke-width="10" stroke-linecap="round" />
+    <path d="M 282 212 A 30 30 0 0 1 312 210" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" />
+
+    <!-- Head (Segment 6, identical silhouette, happy open mouth) -->
+    <rect x="308" y="172" width="118" height="106" rx="53" fill="#C8FF3D" stroke="#101114" stroke-width="10" />
+    <path d="M 326 254 C 348 268, 386 268, 408 254" stroke="#7DD321" stroke-width="11" stroke-linecap="round" />
+    <path d="M 334 190 C 350 182, 376 182, 392 188" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" />
+
+    <!-- Eyes & open bite mouth -->
+    <circle cx="364" cy="206" r="8.5" fill="#101114" />
+    <circle cx="361" cy="203" r="2.5" fill="#FFFFFF" />
+    <circle cx="396" cy="206" r="8.5" fill="#101114" />
+    <circle cx="393" cy="203" r="2.5" fill="#FFFFFF" />
+    <path d="M 372 232 L 406 232 C 406 252, 378 254, 372 232 Z" fill="#101114" stroke="#101114" stroke-width="4" stroke-linejoin="round" />
+  </g>
+
+  <!-- Lime food pellet in front of mouth with clean breathing gap -->
+  <circle cx="426" cy="236" r="19" fill="#C8FF3D" stroke="#101114" stroke-width="9" />
+  <path d="M 415 245 A 14 14 0 0 0 437 245" stroke="#7DD321" stroke-width="5" stroke-linecap="round" />
+  <circle cx="419" cy="228" r="3.5" fill="#FFFFFF" />
+
+  <!-- Bite / sparkle accents (3 crisp accents) -->
+  <path d="M 416 198 L 422 182" stroke="#101114" stroke-width="8" stroke-linecap="round" />
+  <path d="M 450 212 L 464 202" stroke="#101114" stroke-width="8" stroke-linecap="round" />
+  <path d="M 448 256 C 450 266, 453 269, 463 271 C 453 273, 450 276, 448 286 C 446 276, 443 273, 433 271 C 443 269, 446 266, 448 256 Z" fill="#C8FF3D" stroke="#101114" stroke-width="6" stroke-linejoin="round" />
+</svg>

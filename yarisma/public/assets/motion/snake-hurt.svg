@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <!-- Ground shadow -->
+  <ellipse cx="240" cy="370" rx="154" ry="18" fill="#8C8E90" opacity="0.28" />
+
+  <g transform="translate(-16, 0)">
+    <!-- Tail tip -->
+    <path d="M 96 292 C 74 288, 66 266, 82 254 C 94 246, 112 260, 114 278" fill="#C8FF3D" stroke="#101114" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Segments 1..5 identical to snake-idle -->
+    <circle cx="114" cy="296" r="28" fill="#C8FF3D" stroke="#101114" stroke-width="10" />
+    <path d="M 96 310 A 22 22 0 0 0 132 310" stroke="#7DD321" stroke-width="8" stroke-linecap="round" />
+
+    <circle cx="154" cy="308" r="35" fill="#C8FF3D" stroke="#101114" stroke-width="10" />
+    <path d="M 131 324 A 28 28 0 0 0 177 324" stroke="#7DD321" stroke-width="9" stroke-linecap="round" />
+    <path d="M 140 284 A 24 24 0 0 1 164 282" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" />
+
+    <circle cx="204" cy="294" r="39" fill="#C8FF3D" stroke="#101114" stroke-width="10" />
+    <path d="M 178 313 A 32 32 0 0 0 230 313" stroke="#7DD321" stroke-width="10" stroke-linecap="round" />
+    <path d="M 188 267 A 28 28 0 0 1 214 264" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" />
+
+    <circle cx="252" cy="258" r="41" fill="#C8FF3D" stroke="#101114" stroke-width="10" />
+    <path d="M 226 279 A 34 34 0 0 0 278 279" stroke="#7DD321" stroke-width="10" stroke-linecap="round" />
+    <path d="M 234 229 A 28 28 0 0 1 262 226" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" />
+
+    <circle cx="300" cy="242" r="43" fill="#C8FF3D" stroke="#101114" stroke-width="10" />
+    <path d="M 272 264 A 36 36 0 0 0 328 264" stroke="#7DD321" stroke-width="10" stroke-linecap="round" />
+    <path d="M 282 212 A 30 30 0 0 1 312 210" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" />
+
+    <!-- Head (Segment 6) -->
+    <rect x="308" y="172" width="118" height="106" rx="53" fill="#C8FF3D" stroke="#101114" stroke-width="10" />
+    <path d="M 326 254 C 348 268, 386 268, 408 254" stroke="#7DD321" stroke-width="11" stroke-linecap="round" />
+    <path d="M 334 190 C 350 182, 376 182, 392 188" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" />
+
+    <!-- Hurt expression: one squinted >< eye, one open eye, wavy mouth -->
+    <path d="M 352 202 L 368 210 L 352 218" stroke="#101114" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="396" cy="210" r="8.5" fill="#101114" />
+    <circle cx="393" cy="207" r="2.5" fill="#FFFFFF" />
+    <path d="M 364 244 Q 374 234 384 244 T 404 244" stroke="#101114" stroke-width="8" stroke-linecap="round" />
+  </g>
+
+  <!-- Two small bump/impact stars next to head (non-violent) -->
+  <path d="M 416 130 C 418 144, 422 148, 436 150 C 422 152, 418 156, 416 170 C 414 156, 410 152, 396 150 C 410 148, 414 144, 416 130 Z" fill="#C8FF3D" stroke="#101114" stroke-width="7" stroke-linejoin="round" />
+  <path d="M 448 182 C 450 192, 453 195, 463 197 C 453 199, 450 202, 448 212 C 446 202, 443 199, 433 197 C 443 195, 446 192, 448 182 Z" fill="#FFFFFF" stroke="#101114" stroke-width="6" stroke-linejoin="round" />
+</svg>

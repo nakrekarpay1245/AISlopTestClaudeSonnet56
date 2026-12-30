@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <!-- Ground shadow -->
+  <ellipse cx="256" cy="428" rx="116" ry="14" fill="#8C8E90" opacity="0.24" />
+
+  <!-- Chip pins around rounded AI/model node -->
+  <path d="M 192 92 V 124 M 256 92 V 124 M 320 92 V 124" stroke="#101114" stroke-width="12" stroke-linecap="round" />
+  <path d="M 192 388 V 416 M 256 388 V 416 M 320 388 V 416" stroke="#101114" stroke-width="12" stroke-linecap="round" />
+  <path d="M 92 192 H 124 M 92 256 H 124 M 92 320 H 124" stroke="#101114" stroke-width="12" stroke-linecap="round" />
+  <path d="M 388 192 H 420 M 388 256 H 420 M 388 320 H 420" stroke="#101114" stroke-width="12" stroke-linecap="round" />
+
+  <!-- Main rounded chip / node card -->
+  <rect x="124" y="124" width="264" height="264" rx="52" fill="#FFFFFF" stroke="#101114" stroke-width="12" />
+
+  <!-- Dark visor / core -->
+  <rect x="164" y="176" width="184" height="106" rx="28" fill="#101114" />
+  <circle cx="214" cy="229" r="18" fill="#C8FF3D" />
+  <circle cx="298" cy="229" r="18" fill="#C8FF3D" />
+  <circle cx="209" cy="223" r="5" fill="#FFFFFF" />
+  <circle cx="293" cy="223" r="5" fill="#FFFFFF" />
+
+  <!-- Lower lime accent bar -->
+  <rect x="196" y="314" width="120" height="24" rx="12" fill="#C8FF3D" stroke="#101114" stroke-width="8" />
+</svg>

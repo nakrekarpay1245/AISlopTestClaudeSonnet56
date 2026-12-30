@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <!-- Subtle ground shadow -->
+  <ellipse cx="256" cy="414" rx="102" ry="14" fill="#8C8E90" opacity="0.24" />
+
+  <!-- Hollow lime ring (thick circular band with dark ink outlines) -->
+  <circle cx="256" cy="256" r="106" stroke="#101114" stroke-width="58" />
+  <circle cx="256" cy="256" r="106" stroke="#C8FF3D" stroke-width="34" />
+  <path d="M 184 184 A 102 102 0 0 1 256 154" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" />
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <ellipse cx="256" cy="434" rx="126" ry="14" fill="#8C8E90" opacity="0.24" />
+
+  <!-- Archive Box / Folder Card -->
+  <path d="M 136 86 H 324 L 392 154 V 390 C 392 408, 378 422, 360 422 H 136 C 118 422, 104 408, 104 390 V 118 C 104 100, 118 86, 136 86 Z" fill="#FFFFFF" stroke="#101114" stroke-width="12" stroke-linejoin="round" />
+  <path d="M 324 86 V 154 H 392" stroke="#101114" stroke-width="10" stroke-linejoin="round" />
+
+  <!-- Center Zipper Track (no "ZIP" text) -->
+  <rect x="206" y="86" width="44" height="276" fill="#DADBD3" stroke="#101114" stroke-width="8" />
+  <path d="M 206 120 H 228 M 228 140 H 250 M 206 160 H 228 M 228 180 H 250 M 206 200 H 228 M 228 220 H 250 M 206 240 H 228 M 228 260 H 250" stroke="#101114" stroke-width="8" stroke-linecap="round" />
+
+  <!-- Lime Zipper Pull Tab -->
+  <rect x="200" y="284" width="56" height="78" rx="14" fill="#C8FF3D" stroke="#101114" stroke-width="10" />
+  <circle cx="228" cy="332" r="9" fill="#101114" />
+</svg>

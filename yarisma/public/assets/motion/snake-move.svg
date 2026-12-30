@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <!-- Ground shadow -->
+  <ellipse cx="268" cy="364" rx="168" ry="16" fill="#8C8E90" opacity="0.26" />
+
+  <!-- Motion dots behind tail -->
+  <circle cx="62" cy="288" r="10" fill="#C8FF3D" stroke="#101114" stroke-width="7" />
+  <circle cx="88" cy="262" r="7" fill="#FFFFFF" stroke="#101114" stroke-width="6" />
+
+  <!-- Stretched horizontal segments (tail to head, mid-segment slightly lifted) -->
+  <circle cx="106" cy="296" r="26" fill="#C8FF3D" stroke="#101114" stroke-width="10" />
+  <path d="M 90 308 A 20 20 0 0 0 122 308" stroke="#7DD321" stroke-width="8" stroke-linecap="round" />
+
+  <circle cx="152" cy="292" r="33" fill="#C8FF3D" stroke="#101114" stroke-width="10" />
+  <path d="M 131 307 A 26 26 0 0 0 173 307" stroke="#7DD321" stroke-width="9" stroke-linecap="round" />
+
+  <!-- Slightly lifted middle segment -->
+  <circle cx="206" cy="266" r="37" fill="#C8FF3D" stroke="#101114" stroke-width="10" />
+  <path d="M 182 284 A 30 30 0 0 0 230 284" stroke="#7DD321" stroke-width="9" stroke-linecap="round" />
+  <path d="M 192 240 A 26 26 0 0 1 218 238" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" />
+
+  <circle cx="262" cy="278" r="38" fill="#C8FF3D" stroke="#101114" stroke-width="10" />
+  <path d="M 237 297 A 31 31 0 0 0 287 297" stroke="#7DD321" stroke-width="9" stroke-linecap="round" />
+
+  <circle cx="314" cy="274" r="40" fill="#C8FF3D" stroke="#101114" stroke-width="10" />
+  <path d="M 288 295 A 33 33 0 0 0 340 295" stroke="#7DD321" stroke-width="10" stroke-linecap="round" />
+  <path d="M 298 245 A 28 28 0 0 1 326 244" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" />
+
+  <!-- Head (Segment 6, facing right, aligned with snake-idle) -->
+  <rect x="330" y="210" width="116" height="104" rx="52" fill="#C8FF3D" stroke="#101114" stroke-width="10" />
+  <path d="M 348 290 C 370 304, 406 304, 428 290" stroke="#7DD321" stroke-width="11" stroke-linecap="round" />
+  <path d="M 356 228 C 372 220, 396 220, 412 226" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" />
+
+  <!-- Eyes & Smile -->
+  <circle cx="386" cy="246" r="8.5" fill="#101114" />
+  <circle cx="383" cy="243" r="2.5" fill="#FFFFFF" />
+  <circle cx="418" cy="246" r="8.5" fill="#101114" />
+  <circle cx="415" cy="243" r="2.5" fill="#FFFFFF" />
+  <path d="M 388 274 Q 406 286 424 274" stroke="#101114" stroke-width="8" stroke-linecap="round" />
+</svg>

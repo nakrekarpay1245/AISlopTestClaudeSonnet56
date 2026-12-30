@@ -1,0 +1,1 @@
+Bu dört kısa efekt bu görev kapsamında Python ile özgün olarak üretilmiştir. Üçüncü taraf sample veya kayıt kullanılmamıştır. Yeni konuşma/TTS içermez.

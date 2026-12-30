@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <!-- Ground shadow -->
+  <ellipse cx="256" cy="436" rx="110" ry="15" fill="#8C8E90" opacity="0.26" />
+
+  <!-- Small lime victory check badge above head -->
+  <circle cx="328" cy="100" r="32" fill="#C8FF3D" stroke="#101114" stroke-width="8" />
+  <path d="M 314 100 L 324 110 L 344 90" stroke="#101114" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Coiled base tail & upright proud segments -->
+  <path d="M 164 402 C 138 400, 128 378, 144 362 C 156 352, 174 362, 176 380" fill="#C8FF3D" stroke="#101114" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+
+  <circle cx="192" cy="396" r="32" fill="#C8FF3D" stroke="#101114" stroke-width="10" />
+  <path d="M 172 412 A 24 24 0 0 0 212 412" stroke="#7DD321" stroke-width="8" stroke-linecap="round" />
+
+  <circle cx="244" cy="390" r="36" fill="#C8FF3D" stroke="#101114" stroke-width="10" />
+  <path d="M 220 408 A 28 28 0 0 0 268 408" stroke="#7DD321" stroke-width="9" stroke-linecap="round" />
+
+  <circle cx="272" cy="340" r="39" fill="#C8FF3D" stroke="#101114" stroke-width="10" />
+  <path d="M 248 358 A 30 30 0 0 0 296 358" stroke="#7DD321" stroke-width="9" stroke-linecap="round" />
+
+  <circle cx="248" cy="284" r="41" fill="#C8FF3D" stroke="#101114" stroke-width="10" />
+  <path d="M 222 305 A 34 34 0 0 0 274 305" stroke="#7DD321" stroke-width="10" stroke-linecap="round" />
+
+  <circle cx="242" cy="230" r="42" fill="#C8FF3D" stroke="#101114" stroke-width="10" />
+  <path d="M 216 250 A 34 34 0 0 0 268 250" stroke="#7DD321" stroke-width="10" stroke-linecap="round" />
+
+  <!-- Upright happy head -->
+  <rect x="200" y="120" width="118" height="106" rx="53" fill="#C8FF3D" stroke="#101114" stroke-width="10" />
+  <path d="M 218 202 C 240 216, 278 216, 300 202" stroke="#7DD321" stroke-width="11" stroke-linecap="round" />
+  <path d="M 226 138 C 242 130, 268 130, 284 136" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" />
+
+  <!-- Happy ^ ^ eyes & big smile -->
+  <path d="M 242 162 Q 250 150 258 162" stroke="#101114" stroke-width="8" stroke-linecap="round" />
+  <path d="M 278 162 Q 286 150 294 162" stroke="#101114" stroke-width="8" stroke-linecap="round" />
+  <path d="M 248 182 Q 270 200 292 182" stroke="#101114" stroke-width="8" stroke-linecap="round" />
+</svg>

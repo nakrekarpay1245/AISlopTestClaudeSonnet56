@@ -1,0 +1,54 @@
+Sesi Gemini TTS ile üreteceğim, onun için de bana yekpare bir metin ver. Bir de gemini tts içinde <breath> gibi etiketler var bunlar sayesinde sese şekilde verebiliyoruz, yani kaç tane var bilmniyorum ama sen bunalrı bulur o metnin arasına da eklersin
+benim bu konuda bir notum var
+---
+Google AI Studio’daki Gemini 3.8 TTS (gemini-3.8-flash-tts / gemini-3.8-flash-lite-tts) seslendirme arayüzünde < > + Expression menüsünde yer alan ve resmi olarak desteklenen 40 adet satır içi ifade (vocal & pause) etiketi bulunur[1][2][3].
+Bunlar konuşma metninin içine <etiket> şeklinde, açılı parantezler arasına yazılır[4][5].
+Gülme ve Neşe İfadeleri
+<laugh> / <laughter> – Gülme / kahkaha[3][6]
+<chuckle> / <chuckles> – Hafifçe gülme, kıkırdama[3][6]
+<giggle> – Kıkırdama (daha ince/neşeli gülüş)[3][6]
+<snicker> – Bıyık altından / alaycı kıkırdama[3][6]
+<cackle> – Tiz, abartılı veya kötücül kahkaha[3][6]
+<cheer> – Tezahürat, coşkulu sevinç tepkisi[3][6]
+Nefes, İç Çekme ve Esneme
+<breath> – Normal nefes alma sesi[3][6]
+<heavy breath> – Derin / ağır nefes alma[3][6]
+<exhales> – Nefes verme ("fuh" diye soluk bırakma)[3][6]
+<pant> – Nefes nefese kalma, soluk soluğa olma[3][6]
+<gasp> – Şaşkınlıkla veya korkuyla aniden nefesini tutma / içini çekme[3][6]
+<sigh> / <sighs> – İç çekme, oflama[3][6]
+<phew> – Oh be / rahatlama nefesi ("ohhh")[3][6]
+<pff> – Küçümseyen veya bıkkın şekilde ağızdan/burundan nefes üfleme ("pff")[3][6]
+<yawn> – Esneme[3]
+Ağlama, Acı ve Üzüntü
+<cry> – Ağlama[3][6]
+<sob> – Hıçkırarak ağlama[3]
+<whimper> – İnleme, sızlanma, kısık sesle ağlamaklı ses çıkarma[3]
+<groan> – Hoşnutsuzluk veya acı ile inleme / homurdanma[3][6]
+<moan> – Acı, yorgunluk veya ıstırap iniltisi[3][6]
+Öfke, Bağırma ve Çığlık
+<argh> – Bıkkınlık, sinir veya acı nidası ("aargh!")[3][6]
+<scream> – Çığlık atma[3][6]
+<shriek> – Çok tiz, keskin çığlık[3][6]
+<shout> – Yüksek sesle bağırma[3][6]
+<growl> – Alçaktan hırlama / kızgın homurtu[3][6]
+<grr> – Hırlama ("grrr")[3][6]
+<grunt> – Zorlanma, güç harcama veya kısa tepki homurtusu ("ıhh / hıh")[3][6]
+<hiss> – Tıslama veya keskin "şşşt" sesi[3][6]
+Boğaz, Burun ve Diğer Tepkiler
+<cough> – Öksürme[3][6]
+<throat-clearing> – Boğaz temizleme ("öhöm")[3]
+<sneeze> – Hapşırma[3][6]
+<snort> – Burnundan gülme veya küçümseyerek "hıh" diye burun çekme[3][6]
+<tsk> – Dil şaklatma / cıklama ("cık cık")[3]
+Fısıltı ve Duraklamalar
+<whispers> / <whispering> – Fısıldama[3]
+<short pause> – Kısa duraklama[3][7]
+<long pause> – Uzun duraklama[3][7]
+Kullanırken Dikkat Edilmesi Gereken İpuçları
+Etiketleri İngilizce bırakın: Seslendireceğiniz metin Türkçe olsa bile <sigh>, <laugh>, <short pause> gibi etiketleri mutlaka orijinal İngilizce haliyle yazmalısınız[7][8].
+Listenin dışına çıkmayın: Desteklenen bu liste dışındaki uydurma etiketler (ör. <angry> veya <sniff> gibi) ses efekti olarak uygulanmak yerine model tarafından kelime olarak sesli okunabilir veya sonraki etiketleri bozabilir[9][10].
+Duygu ve ton için Style alanını kullanın: <...> etiketleri sadece anlık ses olayları içindir. Tüm cümlenin "sinirli", "heyecanlı", "alaycı" veya "fısıltılı" okunmasını istiyorsanız, görseldeki Bright, sunny, ... yazan Style kutucuğuna bunu yazmanız gerekir[4].
+Örnek kullanım:
+"Bunu gerçekten yaptın mı? <short pause> İnanamıyorum... <sigh> Neyse, baştan başlayalım <cough> hazır mısın?"
+---

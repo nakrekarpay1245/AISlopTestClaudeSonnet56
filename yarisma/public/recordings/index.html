@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Snake: 10 oyun kaydı</title>
+<link rel="icon" href="data:,">
+<style>
+  :root { color-scheme: dark; --bg: #141517; --line: #2c2e33; --text: #ececee; --soft: #a3a6ad; --sel: #24262b; --mark: #f2b84b; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.5 system-ui, "Segoe UI", Roboto, sans-serif; }
+  .page { display: grid; grid-template-columns: minmax(0, 1fr) 360px; min-height: 100dvh; }
+  main { padding: 24px; min-width: 0; }
+  video { display: block; width: 100%; max-width: calc((100dvh - 190px) * 16 / 9); aspect-ratio: 16 / 9; background: #000; border-radius: 6px; }
+  .info { display: flex; gap: 16px 32px; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; margin-top: 18px; max-width: calc((100dvh - 190px) * 16 / 9); }
+  h1 { font-size: 24px; line-height: 1.25; margin: 0 0 4px; font-weight: 650; text-wrap: balance; }
+  .info p { margin: 0; color: var(--soft); max-width: 62ch; }
+  .err { color: #ff9b8a !important; }
+  .nav { display: flex; gap: 8px; }
+  button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+  .nav button { border: 1px solid var(--line); border-radius: 6px; padding: 9px 16px; min-height: 44px; }
+  .nav button:hover:not(:disabled) { background: var(--sel); }
+  .nav button:disabled { opacity: .4; cursor: default; }
+  :focus-visible { outline: 2px solid var(--mark); outline-offset: 2px; }
+  aside { border-left: 1px solid var(--line); padding: 20px 12px; }
+  aside label { display: flex; align-items: center; gap: 10px; padding: 4px 10px 14px; color: var(--soft); font-size: 15px; cursor: pointer; }
+  input { width: 18px; height: 18px; accent-color: var(--mark); margin: 0; }
+  ol { list-style: none; margin: 0; padding: 0; }
+  li button { display: grid; grid-template-columns: 112px 1fr; gap: 12px; align-items: center; width: 100%; text-align: left; padding: 8px 10px; border-radius: 6px; }
+  li button:hover { background: #1c1e22; }
+  li button[aria-current] { background: var(--sel); }
+  .thumb { position: relative; display: block; }
+  .thumb img { display: block; width: 112px; height: 63px; object-fit: cover; border-radius: 4px; background: #000; }
+  .bar { position: absolute; left: 0; bottom: 0; height: 3px; background: var(--mark); border-radius: 0 0 0 4px; }
+  .name { display: block; font-size: 15px; line-height: 1.35; font-weight: 550; }
+  .sub { display: block; font-size: 14px; color: var(--soft); font-variant-numeric: tabular-nums; }
+  @media (max-width: 960px) {
+    .page { display: block; }
+    main { padding: 0 0 16px; }
+    video { border-radius: 0; max-width: none; position: sticky; top: 0; }
+    .info { padding: 0 16px; max-width: none; }
+    .nav { width: 100%; } .nav button { flex: 1; }
+    aside { border-left: 0; border-top: 1px solid var(--line); padding: 14px 6px 24px; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <video id="v" controls playsinline preload="metadata"></video>
+    <div class="info">
+      <div><h1 id="title"></h1><p id="desc"></p></div>
+      <div class="nav"><button id="prev">Önceki</button><button id="next">Sonraki</button></div>
+    </div>
+  </main>
+  <aside aria-label="Kayıt listesi">
+    <label><input type="checkbox" id="auto" checked> Bitince sıradakine geç</label>
+    <ol id="list"></ol>
+  </aside>
+</div>
+<script>
+const items = [
+  ["01-ay-sarmali", "AY SARMALI", 240],
+  ["02-kintsugi", "KINTSUGI", 240],
+  ["03-sir", "SIR", 210],
+  ["04-kuyrukyildizi", "KUYRUKYILDIZI", 240],
+  ["05-pelagic", "PELAGIC", 180],
+  ["06-yildiz-yilani", "YILDIZ YILANI", 240],
+  ["07-sumi", "SUMI", 240],
+  ["08-abis", "ABİS", 270],
+  ["09-yilan-loop", "YILAN LOOP", 240],
+  ["10-yanki", "YANKI", 240],
+];
+const mmss = (t) => `${Math.floor(t / 60)}:${String(t % 60).padStart(2, "0")}`;
+const $ = (id) => document.getElementById(id), v = $("v"), KEY = "video-2-kayitlari";
+let store = {}; try { store = JSON.parse(localStorage.getItem(KEY)) || {}; } catch {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch {} };
+store.pos ??= {}; $("auto").checked = store.auto !== false;
+let cur = -1;
+
+const rows = items.map(([file, name, sure], i) => {
+  const li = document.createElement("li"), b = document.createElement("button");
+  b.innerHTML = `<span class="thumb"><img src="thumbs/${file}.jpg" alt="" width="112" height="63"><span class="bar"></span></span><span><span class="name">${i + 1}. ${name}</span><span class="sub">${mmss(sure)}</span></span>`;
+  b.onclick = () => open(i, true); li.append(b); $("list").append(li); return b;
+});
+const bar = (i) => { const p = store.pos[i] || 0; rows[i].querySelector(".bar").style.width = Math.min(100, p / items[i][2] * 100) + "%"; };
+rows.forEach((_, i) => bar(i));
+
+function open(i, play) {
+  if (i === cur) { if (play) v.play(); return; }
+  cur = i; const [file, name, sure] = items[i];
+  $("title").textContent = `${i + 1}. ${name}`; $("desc").textContent = ""; $("desc").className = "";
+  document.title = `${i + 1}. ${name} | Oyun kayıtları`;
+  rows.forEach((b, k) => k === i ? b.setAttribute("aria-current", "true") : b.removeAttribute("aria-current"));
+  $("prev").disabled = i === 0; $("next").disabled = i === items.length - 1;
+  v.poster = `thumbs/${file}.jpg`; v.src = file + ".mp4";
+  const at = store.pos[i] || 0;
+  if (at > 2 && at < sure - 5) v.addEventListener("loadedmetadata", () => { v.currentTime = at; }, { once: true });
+  history.replaceState(null, "", "#" + (i + 1)); store.cur = i; save();
+  if (play) v.play().catch(() => {});
+}
+let last = 0;
+v.ontimeupdate = () => { if (v.readyState < 2 || Math.abs(v.currentTime - last) < 1) return; last = v.currentTime; store.pos[cur] = last; bar(cur); save(); };
+v.onended = () => { store.pos[cur] = items[cur][2]; bar(cur); save(); if ($("auto").checked && cur < items.length - 1) open(cur + 1, true); };
+v.onerror = () => { $("desc").textContent = "Bu kayıt açılamadı. Sayfayı yenileyip tekrar dene."; $("desc").className = "err"; };
+$("prev").onclick = () => open(cur - 1, true);
+$("next").onclick = () => open(cur + 1, true);
+$("auto").onchange = (e) => { store.auto = e.target.checked; save(); };
+const h = parseInt(location.hash.slice(1), 10);
+open(h >= 1 && h <= items.length ? h - 1 : store.cur < items.length ? store.cur : 0, false);
+</script>
+</body>
+</html>

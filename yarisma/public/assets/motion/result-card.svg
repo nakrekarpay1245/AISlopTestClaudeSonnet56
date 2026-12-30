@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <ellipse cx="256" cy="422" rx="146" ry="14" fill="#8C8E90" opacity="0.24" />
+
+  <!-- Blank rounded result card -->
+  <rect x="84" y="114" width="344" height="284" rx="40" fill="#FFFFFF" stroke="#101114" stroke-width="12" />
+
+  <!-- Small mini file/zip icon on left (no numbers/text) -->
+  <path d="M 134 176 H 204 L 226 198 V 298 C 226 308, 218 316, 208 316 H 134 C 124 316, 116 308, 116 298 V 194 C 116 184, 124 176, 134 176 Z" fill="#F7F0E1" stroke="#101114" stroke-width="9" stroke-linejoin="round" />
+  <rect x="158" y="176" width="16" height="84" fill="#DADBD3" stroke="#101114" stroke-width="5" />
+  <rect x="154" y="258" width="24" height="32" rx="6" fill="#C8FF3D" stroke="#101114" stroke-width="6" />
+
+  <!-- Abstract pill placeholder bars (zero text/numbers) -->
+  <rect x="256" y="194" width="128" height="22" rx="11" fill="#52555C" />
+  <rect x="256" y="236" width="104" height="18" rx="9" fill="#DADBD3" />
+  <rect x="256" y="274" width="120" height="18" rx="9" fill="#DADBD3" />
+
+  <!-- Check badge in top-right corner -->
+  <circle cx="404" cy="126" r="46" fill="#C8FF3D" stroke="#101114" stroke-width="11" />
+  <path d="M 384 128 L 398 142 L 428 112" stroke="#101114" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

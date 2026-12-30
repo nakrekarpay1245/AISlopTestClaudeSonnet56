@@ -1,0 +1,24 @@
+import { chromium } from "playwright";
+const b = await chromium.launch({ args: ["--no-sandbox","--disable-dev-shm-usage"] });
+const p = await b.newPage({ viewport: { width: 1920, height: 1080 } });
+p.on("pageerror", e => console.log("ERR", e.message.slice(0,160)));
+await p.goto("http://127.0.0.1:5173/", { waitUntil: "load" });
+await p.waitForTimeout(1200);
+await p.keyboard.press("Space");
+await p.waitForTimeout(300);
+await p.evaluate(() => {
+  const g = window.__ay, s = g.state;
+  s.stepMs = 1e9; s.acc = 0;
+  const pts = [];
+  for (let x = 12; x >= 4; x--) pts.push({ x, y: 7 });
+  for (let y = 8; y <= 10; y++) pts.push({ x: 4, y });
+  for (let x = 5; x <= 9; x++) pts.push({ x, y: 10 });
+  s.cells = pts; s.prev = pts.map(c => ({...c}));
+  s.dir = { x: -1, y: 0 }; s.food = { x: 20, y: 3, age: 3000 };
+  s.eaten = 8;
+});
+await p.waitForTimeout(500);
+const info = await p.evaluate(() => { const s = window.__ay.state; const c = s.cells[0];
+  return { x: 154 + (c.x + 0.5) * 62, y: 106 + (c.y + 0.5) * 62 }; });
+await p.screenshot({ path: "shots/head.png", clip: { x: Math.max(0, info.x - 130), y: info.y - 130, width: 420, height: 260 } });
+await b.close();

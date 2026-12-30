@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <!-- Dashed curved connection lines from controller to the TWO chat windows -->
+  <path d="M 152 276 C 148 188, 178 134, 214 120" stroke="#101114" stroke-width="8" stroke-linecap="round" stroke-dasharray="10 14" />
+  <path d="M 226 306 C 276 292, 318 272, 344 242" stroke="#101114" stroke-width="8" stroke-linecap="round" stroke-dasharray="10 14" />
+
+  <!-- Chat Window 1 (top-center) -->
+  <path d="M 200 66 H 324 C 336 66, 346 76, 346 88 V 146 C 346 158, 336 168, 324 168 H 236 L 210 186 V 168 H 200 C 188 168, 178 158, 178 146 V 88 C 178 76, 188 66, 200 66 Z" fill="#FFFFFF" stroke="#101114" stroke-width="10" stroke-linejoin="round" />
+  <circle cx="212" cy="104" r="11" fill="#C8FF3D" stroke="#101114" stroke-width="6" />
+  <rect x="236" y="96" width="84" height="14" rx="7" fill="#52555C" />
+  <rect x="202" y="126" width="118" height="14" rx="7" fill="#DADBD3" />
+
+  <!-- Chat Window 2 (upper-right) -->
+  <path d="M 326 184 H 426 C 438 184, 448 194, 448 206 V 264 C 448 276, 438 286, 426 286 H 356 L 332 304 V 286 H 326 C 314 286, 304 276, 304 264 V 206 C 304 194, 314 184, 326 184 Z" fill="#FFFFFF" stroke="#101114" stroke-width="10" stroke-linejoin="round" />
+  <circle cx="338" cy="222" r="11" fill="#C8FF3D" stroke="#101114" stroke-width="6" />
+  <rect x="362" y="214" width="62" height="14" rx="7" fill="#52555C" />
+  <rect x="328" y="244" width="96" height="14" rx="7" fill="#DADBD3" />
+
+  <!-- Unknown connection badges with question marks -->
+  <circle cx="154" cy="186" r="28" fill="#C8FF3D" stroke="#101114" stroke-width="8" />
+  <path d="M 145 178 C 145 170, 163 170, 163 179 C 163 185, 154 187, 154 193" stroke="#101114" stroke-width="7" stroke-linecap="round" />
+  <circle cx="154" cy="203" r="4" fill="#101114" />
+
+  <circle cx="288" cy="284" r="28" fill="#C8FF3D" stroke="#101114" stroke-width="8" />
+  <path d="M 279 276 C 279 268, 297 268, 297 277 C 297 283, 288 285, 288 291" stroke="#101114" stroke-width="7" stroke-linecap="round" />
+  <circle cx="288" cy="301" r="4" fill="#101114" />
+
+  <!-- Generic Game Controller (bottom-left) -->
+  <ellipse cx="164" cy="434" rx="86" ry="12" fill="#8C8E90" opacity="0.25" />
+  <path d="M 104 304 H 224 C 248 304, 266 322, 268 350 L 272 396 C 274 416, 256 428, 238 422 L 214 402 H 114 L 90 422 C 72 428, 54 416, 56 396 L 60 350 C 62 322, 80 304, 104 304 Z" fill="#FFFFFF" stroke="#101114" stroke-width="10" stroke-linejoin="round" />
+  <path d="M 108 318 H 220" stroke="#DADBD3" stroke-width="6" stroke-linecap="round" />
+
+  <!-- Controller D-pad (left) -->
+  <path d="M 110 338 V 374 M 92 356 H 128" stroke="#101114" stroke-width="14" stroke-linecap="round" />
+  <path d="M 110 342 V 370 M 96 356 H 124" stroke="#C8FF3D" stroke-width="6" stroke-linecap="round" />
+
+  <!-- Controller center pills -->
+  <rect x="148" y="352" width="12" height="8" rx="4" fill="#52555C" />
+  <rect x="168" y="352" width="12" height="8" rx="4" fill="#52555C" />
+
+  <!-- Controller action buttons (right) -->
+  <circle cx="220" cy="344" r="11" fill="#C8FF3D" stroke="#101114" stroke-width="6" />
+  <circle cx="202" cy="366" r="11" fill="#7DD321" stroke="#101114" stroke-width="6" />
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <rect x="68" y="88" width="376" height="336" rx="48" fill="#FFFFFF" stroke="#101114" stroke-width="12" />
+
+  <!-- Slider 1 (knob left-mid) -->
+  <rect x="114" y="152" width="284" height="22" rx="11" fill="#DADBD3" stroke="#101114" stroke-width="7" />
+  <rect x="114" y="152" width="84" height="22" rx="11" fill="#C8FF3D" stroke="#101114" stroke-width="7" />
+  <circle cx="196" cy="163" r="26" fill="#C8FF3D" stroke="#101114" stroke-width="10" />
+
+  <!-- Slider 2 (knob right) -->
+  <rect x="114" y="245" width="284" height="22" rx="11" fill="#DADBD3" stroke="#101114" stroke-width="7" />
+  <rect x="114" y="245" width="212" height="22" rx="11" fill="#C8FF3D" stroke="#101114" stroke-width="7" />
+  <circle cx="326" cy="256" r="26" fill="#FFFFFF" stroke="#101114" stroke-width="10" />
+
+  <!-- Slider 3 (knob center) -->
+  <rect x="114" y="338" width="284" height="22" rx="11" fill="#DADBD3" stroke="#101114" stroke-width="7" />
+  <rect x="114" y="338" width="144" height="22" rx="11" fill="#C8FF3D" stroke="#101114" stroke-width="7" />
+  <circle cx="256" cy="349" r="26" fill="#C8FF3D" stroke="#101114" stroke-width="10" />
+</svg>

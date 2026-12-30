@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <!-- Dashed connection between strictly TWO chat bubbles -->
+  <path d="M 192 222 C 234 256, 278 256, 320 290" stroke="#101114" stroke-width="9" stroke-linecap="round" stroke-dasharray="10 14" />
+
+  <!-- Chat Bubble 1 (top-left) -->
+  <path d="M 88 86 H 228 C 242 86, 254 98, 254 112 V 182 C 254 196, 242 208, 228 208 H 134 L 106 230 V 208 H 88 C 74 208, 62 196, 62 182 V 112 C 62 98, 74 86, 88 86 Z" fill="#FFFFFF" stroke="#101114" stroke-width="10" stroke-linejoin="round" />
+  <circle cx="98" cy="130" r="12" fill="#C8FF3D" stroke="#101114" stroke-width="6" />
+  <rect x="124" y="122" width="94" height="16" rx="8" fill="#52555C" />
+  <rect x="88" y="156" width="130" height="16" rx="8" fill="#DADBD3" />
+
+  <!-- Chat Bubble 2 (bottom-right) -->
+  <path d="M 284 294 H 424 C 438 294, 450 306, 450 320 V 390 C 450 404, 438 416, 424 416 H 396 V 438 L 368 416 H 284 C 270 416, 258 404, 258 390 V 320 C 258 306, 270 294, 284 294 Z" fill="#FFFFFF" stroke="#101114" stroke-width="10" stroke-linejoin="round" />
+  <circle cx="294" cy="338" r="12" fill="#C8FF3D" stroke="#101114" stroke-width="6" />
+  <rect x="320" y="330" width="94" height="16" rx="8" fill="#52555C" />
+  <rect x="284" y="364" width="130" height="16" rx="8" fill="#DADBD3" />
+
+  <!-- Center Question Mark Badge -->
+  <circle cx="256" cy="252" r="42" fill="#C8FF3D" stroke="#101114" stroke-width="10" />
+  <path d="M 242 238 C 242 224, 270 224, 270 240 C 270 250, 256 252, 256 262" stroke="#101114" stroke-width="9" stroke-linecap="round" />
+  <circle cx="256" cy="278" r="5.5" fill="#101114" />
+</svg>
